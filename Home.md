@@ -4,9 +4,9 @@ Worms like with Godot and C#
 
 1. Player movement
 1. Throw object and weapons
-  1. grenade (explosion after throw and XX seconds)
-  1. gun (straight line)
-  1. Bazooka (Projectile with ballistic, explode when it touches something)
+   1. grenade (explosion after throw and XX seconds)
+   1. gun (straight line)
+   1. Bazooka (Projectile with ballistic, explode when it touches something)
 1. Player health
 1. Destructible terrain
 1. Turn play
